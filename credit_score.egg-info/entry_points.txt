@@ -1,0 +1,2 @@
+[console_scripts]
+credit_score = credit_score.streamlitfrontend:run
